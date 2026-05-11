@@ -1,0 +1,31 @@
+#include <stdio.h>
+
+int main() {
+    int i, n;
+    float scale;
+
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+
+    float arr[n];
+
+    printf("Enter %d elements:\n", n);
+    for (i = 0; i < n; i++) {
+        scanf("%f", &arr[i]);
+    }
+
+    printf("Enter scale factor: ");
+    scanf("%f", &scale);
+
+    // Scaling operation
+    for (i = 0; i < n; i++) {
+        arr[i] = arr[i] * scale;
+    }
+
+    printf("\nScaled values:\n");
+    for (i = 0; i < n; i++) {
+        printf("%.2f ", arr[i]);
+    }
+
+    return 0;
+}
